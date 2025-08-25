@@ -1,0 +1,201 @@
+.image img{
+    width: 100%;
+    height: auto;
+}
+.parent h2{
+    color: #2d465e;
+}
+.parent h3{
+    color: #0d83fd;
+}
+header{
+    background-color: #e9f4ff;
+}
+ul{
+    list-style: none;
+}
+.picture img{
+    width: 100%;
+    height: auto;
+}
+.top-nav{
+    top: 10px;
+}
+.navbar{
+    width: 90%;
+    padding: 10px;
+}
+.picture .small-image{
+    position: absolute;
+    top: 20%;
+    left: -10%;
+    border: 8px solid;
+    width: 45%;
+    color: #ffffff;
+}
+.heading-1 li{
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+}
+.heading-2 li{
+    display: flex
+;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+}
+.col h5{
+    color: #0d83fd;
+}
+.col h3{
+    color:#2d465e; 
+}
+.heading-1 li i{
+    color: #0d83fd;
+}
+.heading-2 li i{
+    color: #0d83fd;
+}
+.file img{
+    width: 30%;
+    height: 30%;
+    border-radius: 100%;
+}
+.file p{
+    color: #0d83fd;
+}
+.text i{
+    color: #0d83fd;
+}
+.container h3{
+    color: #2d465e;
+}
+.orange ul li i{
+    color: #0d83fd;
+}
+.photo{
+width: 100%;
+height: auto;
+}
+.test a{
+    text-decoration: none;
+}
+.main-1 i{
+    color:#edb86e;
+}
+.main-2 i{
+    color: #20a5f8;
+}
+.main-3 i{
+    color: #48c88a;
+}
+.main-4 i{
+    color: #f28484;
+}
+.features-icon i{
+    color: #0d83fd;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+.btn-primary{
+    border: 1px solid white;
+}
+.phone img{
+    max-width: 250px;
+    height: auto;
+}
+.call-1{
+    color: white;
+}
+.icon img{
+    width: 90px;
+    opacity: 0.3;
+   
+}
+.icon img:hover{
+opacity: 1;
+filter: grayscale(none);
+}
+#testimonials{
+    background-color: #f3f9ff;
+}
+.boxes img{
+    width: 90px;
+    border-radius: 50px;
+}
+.column{
+background-color: white;
+}
+.star i{
+    color: #ffc107;
+}
+.colour{
+    color: #2d465e;
+}
+#service{
+    background-color: #f3f9ff;
+}
+.meet a{
+    text-decoration: none;
+}
+.pink{
+    background-color: white;
+}
+.meet i{
+    color: #0d83fd;
+}
+.service-1 i{
+    color: #0d83fd;
+    padding: 10px;
+background-color: #eaf3ff;
+}
+.service-1 i:hover{
+    background-color: #0d83fd;
+    color: white;
+}
+.heading-1{
+    color: #2d465e;
+}
+.heading-2{
+    color: #2d465e;
+}
+.dark ul li i{
+   color: #20a5f8;
+}
+.light ul li i{
+    color: #20a5f8;
+}
+.question h2{
+    color: #2d465e;
+}
+.temper .title{
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+.temper .title i{
+    position: absolute;
+    top: -8px;
+    right: 20px;
+    color: #0d83fd;
+    border-radius: 10px;
+}
+.title h4{
+    color: #0d83fd;
+}
+#call{
+    background-color: #0d83fd;
+}
+
+.feature-icon{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #eaf3ff;
+    color: #0d83fd;
+}
